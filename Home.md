@@ -65,7 +65,7 @@ WeaponDetails: Weapon Common State,Battle State
 
 * Assets: Character|Weapon Skelemesh,Animation,Material
 * Blueprints: PlayerCharacter, GameMode , GameplayAbility, Animation Montage
-* Config: Ability,Character,Item,Weapon Data
+* Config: Ability,Character,Item,Weapon,AIFormation Data
 * Input : Input Actions
 * Map: Test Map
 
