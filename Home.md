@@ -2,19 +2,26 @@ Welcome to the AIFormationSystem wiki!
 
 # How to  run example project .
 
- 1.  Buy plugins "Spawn System", and download it  , Add to My Library on Fab
- 2. Open Epic Game Launcher, Find Library, Refresh Fab Library, Find "SpawnAI" Install to Engine
- 3. Open Unreal Project, Open Editor -> Plugins, Find "SpawnAI" and Enable it.
+ 1.  Buy plugins "AI Formation System", and download it  , Add to My Library on Fab
+ 2. Open Epic Game Launcher, Find Library, Refresh Fab Library, Find "AIFormationSystem" Install to Engine
+ 3. Open Unreal Project, Open Editor -> Plugins, Find "AIFormationSystem" and Enable it.
  4.  Open example map, and run
 
-![image](https://github.com/user-attachments/assets/e567ab48-4950-475f-b04d-f13ed31ae7b3)
+![image](https://github.com/user-attachments/assets/559d5c8a-7b78-461e-9e26-fc7e550ccec4)
 
-5. There are multiple ways to trigger enemy spawning in one scene in the sample project.
+# How to modify and add ai formation data
 
-For data accuracy, when you test a particular example, you can uncheck the StartActive of the other three.
+![image](https://github.com/user-attachments/assets/9f9fc20d-dcce-48c1-9d5d-5a6fa34318bc)
 
-![image](https://github.com/user-attachments/assets/e6690856-0acc-48e0-b9de-2921a354eb22)
+"FormationLocation" is the formation when chasing, and "FormationLocationC" is the formation when almost catching up
 
+Configure the corresponding formation according to the number of enemies. The current example provides a formation configuration for 1-10 enemies.
+
+# Debug commands
+
+Enter "AI.Formation.Debug" in the console to see the current formation point movement details.
+
+![image](https://github.com/user-attachments/assets/15bae6da-cfe3-4585-b5a8-7459df6b3344)
 
 # Spawn AI Wave Data detail
 
